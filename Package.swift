@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.19.0")
+            .exact("15.20.0")
         ),
         .package(
             url: "https://github.com/imobile/MaioSDK-v2-iOS.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPMaioAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Maio/releases/download/15.19.0/TPMaioAdapter-15.19.0.xcframework.zip",
-            checksum: "4ab25e561832ff16e96fb3a7f5e93e91d36e940121813d1329ef9f388715ae3a"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Maio/releases/download/15.20.0/TPMaioAdapter-15.20.0.xcframework.zip",
+            checksum: "5598e49d8e24460df0918dc86258260dcf2b8e296391d32f3997603646a3da12"
         ),
     ]
 )
